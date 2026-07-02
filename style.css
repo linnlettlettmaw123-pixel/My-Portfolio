@@ -1,0 +1,41 @@
+.skill-pill {
+    padding: 0.4rem 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    font-size: 0.8rem;
+}
+.project-card {
+    padding: 1.5rem;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+}
+.tech-tag {
+    font-size: 0.7rem;
+    background: #eff6ff;
+    color: #1d4ed8;
+    padding: 0.2rem 0.5rem;
+    border-radius: 0.3rem;
+}
+.skill-pill {
+    padding: 0.4rem 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    font-size: 0.8rem;
+}
+.project-card {
+    padding: 1.5rem;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+}
+.profile-img {
+    width: 350px;          
+    height: 350px;         
+    object-fit: cover;     
+    border-radius: 50%;    
+    background-color: #eeeff0; 
+    padding: 5px solid;          
+}
